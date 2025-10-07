@@ -11,9 +11,11 @@ TOOLS
 
 TASK 
 - richiamare for inserendo la variabile i, la condizione e l'operatore di incemento e decremento
-- eseguire l'operazione che rintraccia i multipli di 3
+- IF eseguire l'operazione che rintraccia i multipli di 3
 - loggare il risultato con Fizz a sostituire il numero corrispondente
 - ELSE IF eseguire l'operazione che rintracci i multipli di 5
 - loggare il risultato con FizzBuzz a sostituire il numero corrispondente
 
 */
+
+for (let i = 1; i <= 100; i++)
